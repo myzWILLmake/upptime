@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.94%",
     "time": 124,
-    "timeDay": 0,
-    "timeWeek": 92,
-    "timeMonth": 89,
+    "timeDay": 75,
+    "timeWeek": 91,
+    "timeMonth": 88,
     "timeYear": 117,
     "dailyMinutesDown": {
       "2025-12-12": 18,
@@ -38,8 +38,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 193,
-    "timeDay": 0,
-    "timeWeek": 185,
+    "timeDay": 188,
+    "timeWeek": 210,
     "timeMonth": 164,
     "timeYear": 189,
     "dailyMinutesDown": {}
@@ -55,10 +55,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 281,
-    "timeDay": 0,
-    "timeWeek": 236,
-    "timeMonth": 231,
+    "time": 280,
+    "timeDay": 57,
+    "timeWeek": 230,
+    "timeMonth": 227,
     "timeYear": 276,
     "dailyMinutesDown": {
       "2025-12-17": 54
@@ -70,15 +70,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/yunze.me.ico",
     "slug": "yunze-me",
     "status": "up",
-    "uptime": "40.00%",
+    "uptime": "40.04%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "56.75%",
-    "time": 662,
-    "timeDay": 0,
-    "timeWeek": 760,
-    "timeMonth": 779,
+    "uptimeYear": "57.03%",
+    "time": 663,
+    "timeDay": 859,
+    "timeWeek": 761,
+    "timeMonth": 782,
     "timeYear": 695,
     "dailyMinutesDown": {
       "2026-05-06": 240,
@@ -237,8 +237,7 @@
       "2025-12-04": 1440,
       "2025-12-03": 1440,
       "2025-12-02": 1440,
-      "2025-12-01": 1440,
-      "2025-11-30": 1440
+      "2025-12-01": 1440
     }
   }
 ]
